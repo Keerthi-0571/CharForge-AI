@@ -102,6 +102,9 @@ python -m unittest discover -s tests -v
 | Vocabulary | 26 characters |
 | Best validation loss | 2.538 |
 | Automated tests | 14 passed |
+### Training and Validation Loss
+
+![Training Loss Curve](results/loss_curve.png)
 
 ## 💡 Sample Generated Names
 
