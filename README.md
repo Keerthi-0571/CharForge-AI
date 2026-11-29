@@ -1,12 +1,17 @@
-# CharForge-AI
+# CharForge-AI 🧠
 
 ### Character-Level Text Generation Using a Bigram Language Model
 
-CharForge-AI is a Python-based character-level text generation project that learns character patterns from a dataset of names and generates new name-like sequences.
+**CharForge-AI** is a Python-based character-level text generation project that learns patterns from a dataset of names and generates new name-like sequences using a Bigram Language Model.
 
 Developed as part of the **SkillNexis Generative AI & LLM Development Internship – Week 2**.
 
-## Features
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical_Computing-orange)
+![Model](https://img.shields.io/badge/Model-Bigram_Language_Model-purple)
+![Tests](https://img.shields.io/badge/Tests-14%20Passed-success)
+
+## ✨ Features
 
 - Character-level text tokenization
 - Custom vocabulary with encoding and decoding
@@ -16,16 +21,16 @@ Developed as part of the **SkillNexis Generative AI & LLM Development Internship
 - Temperature-based text generation
 - Starter-character generation
 - Model saving and loading
-- Automated unit tests
+- Automated unit testing
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - Python
 - NumPy
 - Matplotlib
 - Jupyter Notebook
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 CharForge-AI/
@@ -42,7 +47,7 @@ CharForge-AI/
 └── README.md
 ```
 
-## Installation
+## ⚙️ Installation
 
 Clone the repository:
 
@@ -57,7 +62,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-## Run the Project
+## 🚀 Run the Project
 
 Train the model:
 
@@ -71,33 +76,50 @@ Generate names:
 python generate.py
 ```
 
-Generate names beginning with a specific sequence:
+Generate names starting with a specific sequence:
 
 ```bash
 python generate.py --starter ka -n 5
 ```
 
-## Testing
+## 🧪 Testing
+
+Run the automated tests:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-**Test Results:** 14 tests passed.
+**Test Results: 14/14 tests passed.**
 
-## Results
+## 📊 Model Results
 
-- Dataset: 341 unique names
-- Vocabulary: 26 characters
-- Best validation loss: 2.538
-- Generated samples and training results are available in the `results/` folder.
+| Metric | Result |
+|---|---:|
+| Dataset | 341 unique names |
+| Vocabulary | 26 characters |
+| Best validation loss | 2.538 |
+| Automated tests | 14 passed |
 
-## Author
+## 💡 Sample Generated Names
+
+```text
+kakan
+kavan
+kavi
+ka
+karllarun
+```
+
+Generated samples and training results are available in the `results/` directory.
+
+## 👩‍💻 Author
 
 **K S Keerthi**
 
-GitHub: https://github.com/Keerthi-0571
+- GitHub: [Keerthi-0571](https://github.com/Keerthi-0571)
+- Project: [CharForge-AI](https://github.com/Keerthi-0571/CharForge-AI)
 
 ---
 
-*Built for learning character-level language modeling and foundational LLM concepts.*
+*Built to explore character-level language modeling and foundational LLM concepts.*
