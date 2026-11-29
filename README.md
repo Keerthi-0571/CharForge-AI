@@ -1,6 +1,6 @@
 # CharForge-AI 🧠
 
-![CharForge-AI Banner](assets/CharForge-AI-GitHub-Social-Preview.jpg)
+![CharForge-AI Banner](assets/CharForge-AI%20GitHub%20Banner%20(1).png)
 
 ### Character-Level Text Generation Using a Bigram Language Model
 
