@@ -107,6 +107,7 @@ python -m unittest discover -s tests -v
 ![Training Loss Curve](results/loss_curve.png)
 
 ## 💡 Sample Generated Names
+### Generation with Starter: `ka`
 
 ```text
 kakan
