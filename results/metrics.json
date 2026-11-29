@@ -1,0 +1,23 @@
+{
+  "names": 341,
+  "vocab_size": 26,
+  "train_names": 307,
+  "val_names": 34,
+  "train_pairs": 1990,
+  "val_pairs": 227,
+  "uniform_baseline_loss": 3.258096538021482,
+  "initial_train_loss": 3.26139162082608,
+  "initial_val_loss": 3.2645422691447252,
+  "best_step": 500,
+  "best_train_loss": 2.345569438874606,
+  "best_val_loss": 2.5375881141969603,
+  "final_step": 3000,
+  "final_train_loss": 2.339304566066366,
+  "final_val_loss": 2.625770967839623,
+  "count_baseline_train_loss": 2.4571669623257075,
+  "count_baseline_val_loss": 2.5793745422832743,
+  "steps": 3000,
+  "lr": 0.05,
+  "batch_size": 256,
+  "seed": 42
+}
