@@ -1,87 +1,103 @@
-# Character-Level Name Generator
+# CharForge-AI
 
-**Skill Nexis | LLM Development | Week 2 – Mini Project 2**
+### Character-Level Text Generation Using a Bigram Language Model
 
-A small language model built from scratch with NumPy. It learns which character tends to follow which in a list of names (a **bigram** model), then generates new name-like strings from nothing or from a starter such as `ka`.
+CharForge-AI is a Python-based character-level text generation project that learns character patterns from a dataset of names and generates new name-like sequences.
+
+Developed as part of the **SkillNexis Generative AI & LLM Development Internship – Week 2**.
 
 ## Features
-- Dataset preparation, character vocabulary, and encoding/decoding
-- Separate training and validation sets (split by whole name)
-- Bigram model with its own gradient and Adam optimizer, no deep-learning library needed
-- Training and validation loss recorded every 100 steps, with a loss curve
-- Early stopping: the weights with the best validation loss are kept
-- Generation from an optional starter, with temperature control
-- Saved model, results files and ten generated samples
-- Unit tests, including a numerical check of the gradient
 
-## Project structure
-```
-char-name-generator/
+- Character-level text tokenization
+- Custom vocabulary with encoding and decoding
+- Bigram Language Model implemented using Python and NumPy
+- Model training with cross-entropy loss and Adam optimization
+- Training and validation loss tracking
+- Temperature-based text generation
+- Starter-character generation
+- Model saving and loading
+- Automated unit tests
+
+## Tech Stack
+
+- Python
+- NumPy
+- Matplotlib
+- Jupyter Notebook
+
+## Project Structure
+
+```text
+CharForge-AI/
 ├── charlm/
-│   ├── data.py              # load names, vocabulary, encode/decode, split, pairs
-│   └── model.py             # BigramModel: loss, gradient, training, generation, save/load
-├── train.py                 # trains the model and writes all deliverables
-├── generate.py              # command-line name generator
-├── data/names.txt           # 341 given names (CC0)
-├── notebooks/Week2_Character_Level_Generator.ipynb   # training notebook
-├── models/bigram_model.npz  # saved model
-├── results/                 # losses.csv, loss_curve.png, metrics.json, samples_*.txt
-├── tests/test_charlm.py
-├── docs/assignment2.md      # Assignment 2 write-up
-└── requirements.txt
+├── data/
+├── docs/
+├── models/
+├── notebooks/
+├── results/
+├── tests/
+├── generate.py
+├── train.py
+├── requirements.txt
+└── README.md
 ```
 
-## Setup
+## Installation
+
+Clone the repository:
+
 ```bash
-git clone <your-repo-url>
-cd char-name-generator
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+git clone https://github.com/Keerthi-0571/CharForge-AI.git
+cd CharForge-AI
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
 ```
 
-## Usage
-**Train** (takes a few seconds):
+## Run the Project
+
+Train the model:
+
 ```bash
 python train.py
 ```
-Use your own names file with `python train.py --data path/to/names.txt` (one name per line).
 
-**Generate names** from the saved model:
+Generate names:
+
 ```bash
-python generate.py                         # 10 names
-python generate.py --starter ka -n 5       # names that start with "ka"
-python generate.py --temperature 0.7       # safer, more typical names
+python generate.py
 ```
 
-**Notebook:** open `notebooks/Week2_Character_Level_Generator.ipynb` in Jupyter, VS Code or Google Colab and run all cells. It is self-contained and recreates the dataset if the `data` folder is missing.
+Generate names beginning with a specific sequence:
 
-## Results
-| Measure | Training loss | Validation loss |
-|---------|:-------------:|:---------------:|
-| Random guessing, ln(26) | 3.258 | 3.258 |
-| Untrained model | 3.261 | 3.265 |
-| Best (step 500, weights kept) | 2.346 | 2.538 |
-| End of training (step 3000) | 2.339 | 2.626 |
+```bash
+python generate.py --starter ka -n 5
+```
 
-Validation loss is lowest at step 500 and then rises while training loss stays flat, a mild case of overfitting expected with 341 names.
+## Testing
 
-Ten samples from the trained model (five free, then starters `a`, `k`, `sh`, `m`, `ri`):
-`maa`, `cosasthasari`, `uesha`, `kh`, `amititraslar`, `asan`, `kharaf`, `sh`, `men`, `ria`
-
-![Loss curve](results/loss_curve.png)
-
-See [docs/assignment2.md](docs/assignment2.md) for the full write-up.
-
-## Tests
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-## Limitations
-- A bigram model sees only the previous character, so it cannot judge the length or overall shape of a name. Some samples run too long or stop too early.
-- With 341 names the model overfits quickly, so early stopping is used.
-- Results vary slightly if you change the seed, the data or the split.
+**Test Results:** 14 tests passed.
+
+## Results
+
+- Dataset: 341 unique names
+- Vocabulary: 26 characters
+- Best validation loss: 2.538
+- Generated samples and training results are available in the `results/` folder.
 
 ## Author
-K S Keerthi
+
+**K S Keerthi**
+
+GitHub: https://github.com/Keerthi-0571
+
+---
+
+*Built for learning character-level language modeling and foundational LLM concepts.*
