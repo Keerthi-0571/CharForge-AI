@@ -1,5 +1,7 @@
 # CharForge-AI 🧠
 
+![CharForge-AI Banner](assets/CharForge-AI-GitHub-Social-Preview.jpg)
+
 ### Character-Level Text Generation Using a Bigram Language Model
 
 **CharForge-AI** is a Python-based character-level text generation project that learns patterns from a dataset of names and generates new name-like sequences using a Bigram Language Model.
@@ -49,14 +51,14 @@ CharForge-AI/
 
 ## ⚙️ Installation
 
-Clone the repository:
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Keerthi-0571/CharForge-AI.git
 cd CharForge-AI
 ```
 
-Install dependencies:
+**2. Install dependencies**
 
 ```bash
 pip install -r requirements.txt
@@ -64,19 +66,19 @@ pip install -r requirements.txt
 
 ## 🚀 Run the Project
 
-Train the model:
+**Train the model**
 
 ```bash
 python train.py
 ```
 
-Generate names:
+**Generate names**
 
 ```bash
 python generate.py
 ```
 
-Generate names starting with a specific sequence:
+**Generate names starting with a specific sequence**
 
 ```bash
 python generate.py --starter ka -n 5
@@ -118,7 +120,7 @@ Generated samples and training results are available in the `results/` directory
 **K S Keerthi**
 
 - GitHub: [Keerthi-0571](https://github.com/Keerthi-0571)
-- Project: [CharForge-AI](https://github.com/Keerthi-0571/CharForge-AI)
+- Project Repository: [CharForge-AI](https://github.com/Keerthi-0571/CharForge-AI)
 
 ---
 
